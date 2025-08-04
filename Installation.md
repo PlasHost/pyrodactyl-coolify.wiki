@@ -40,10 +40,21 @@ This assumes you did **Step 1** and **Step 2**.
 1. Click the `Deploy` button on the right of your new resource.
 2. Wait for your server to deploy. (You can check this in the `Logs` tab.)
 
-### Step 6: Setup Pyrodactyl
-This assumes you have connected successfully to your Pyrodactyl server via an internet browser (new tab).
-1. Use the `Terminal` to create a user.
-2. Log in with that user.
+### Step 6: Setup a Pyrodactyl User
+This assumes you did **Step 1**, **Step 2**, and **Step 3**.
+1. Go to the tab labeled `Terminal`.
+2. Connect to the `Container` starting with `pyrodactyl`.
+3. Run this command: `php artisan p:user:make`.
+4. Set up an admin user.
+5. Connect to your panel at the address you put in **Step 4**.
+6. Log in with the user and password you set up.
+
+### Step 7: Configure Pyrodactyl
+This assumes you have connected successfully to your Pyrodactyl server via an internet browser.
+1. Configure your Pyrodactyl panel how you would want.
+
+## Pyrodactyl Help
+You can get help specifically for pyrodactyl: [**here**](https://pyrodactyl.dev/docs)
 
 ## Credits
 Original help: [**from here**](https://github.com/scanash00/coolify/blob/633244224d33f33f312ed787d5cca2f0bfd0ff19/templates/compose/pyrodactyl.yaml)
